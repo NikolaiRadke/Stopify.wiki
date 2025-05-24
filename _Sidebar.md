@@ -1,4 +1,4 @@
-![NOKO](http://www.nikolairadke.de/stopify/stopify_sidebar.png)
+![NOKO](http://www.nikolairadke.de/stopify/stopify_sidebar_2.png)
   
   
 **Navigation**
