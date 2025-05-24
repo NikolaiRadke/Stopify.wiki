@@ -14,7 +14,7 @@ Stopify misst ständig die Umgebungsgeräuische auf bestimmte Frequenzen, die ge
 
 ### Voraussetzungen
 
-Um Spotify mit eigenen Apps und Geräten steuern zu können, ist ein Zugriff auf die hauseigene Programmierschnittstelle, die API notwendig. Das geht allerdings nur mit einem **Premium-Account**. Die freie Variante erlaubt das leider nicht. Stopify wird auf einem Steckbrett zusammengesetzt und ist schnell mit Software beschrieben. Die Materialkosten sind gering, ESP32 und Mikrofon sind zusammen ab ca. **10€** verfügbar.  
+Um Spotify mit eigenen Apps und Geräten steuern zu können, ist ein Zugriff auf die hauseigene Programmierschnittstelle, die API, notwendig. Das geht allerdings nur mit einem **Premium-Account**. Die freie Variante erlaubt das leider nicht. Stopify wird auf einem Steckbrett zusammengesetzt und ist schnell mit Software beschrieben. Die Materialkosten sind gering, ESP32 und Mikrofon sind zusammen ab ca. **10€** verfügbar.  
 
 
 ...noch in Arbeit.
