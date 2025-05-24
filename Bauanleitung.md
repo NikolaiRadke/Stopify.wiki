@@ -1,3 +1,3 @@
 # Bauanleitung
 
-![ESP32](https://www.nikolairadke.de/Stopify/esp32.jpg)
+![ESP32](https://www.nikolairadke.de/stopify/esp32.jpg)
