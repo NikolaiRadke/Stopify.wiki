@@ -5,6 +5,6 @@
 
 [Home](Home)  
 [Was kann Stopify?](Was-kann-Stopify)  
+[Benötige Bauteile](Bauteile)  
   
-
 *Fotos: Nikolai Radke*  
