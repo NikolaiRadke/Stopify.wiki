@@ -12,6 +12,7 @@ Stopify misst ständig die Umgebungsgeräuische auf bestimmte Frequenzen, die ge
   
 ![Stopify](http://www.nikolairadke.de/stopify/stopify_3.jpg)
 
+...nocht in Arbeit.
 
   
 
