@@ -5,3 +5,6 @@
 
 [Home](Home)  
 [Was kann Stopify?](Was-kann-Stopify)  
+  
+
+*Fotos: Nikolai Radke*  
