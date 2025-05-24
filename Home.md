@@ -22,6 +22,7 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie Stopify jeden Haus
 * Linux oder Windows (Mac kann mangels Mac nicht getestet werden)    
 * Arduino IDE 1.6.6 oder neuer
 * esp32 core von Espressif
+* base64 und arduinoFFT Bibliotheken
 * Optional: Spectroid (Android) or SpectrumView (IOS) zur Audioanalyse
 
 ### Benötigtes Werkzeug
