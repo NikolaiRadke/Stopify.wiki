@@ -36,5 +36,5 @@ Und hier gehts [los](Was-kann-Stopify).
   
 [Home](Home)  
 [Was kann Stopify?](Was-kann-Schimpfolino)  
-[Benötige Bauteile](Bauteile)  
+[Bauanleitung](Bauanleitung)  
 
