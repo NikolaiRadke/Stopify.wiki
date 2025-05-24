@@ -13,11 +13,28 @@ Stopify misst ständig die Umgebungsgeräuische auf bestimmte Frequenzen, die ge
 ![Stopify](http://www.nikolairadke.de/stopify/stopify_3.jpg)
 
 ### Voraussetzungen
-
 Um Spotify mit eigenen Apps und Geräten steuern zu können, ist ein Zugriff auf die hauseigene Programmierschnittstelle, die API, notwendig. Das geht allerdings nur mit einem **Premium-Account**. Die freie Variante erlaubt das leider nicht. Stopify wird auf einem Steckbrett zusammengesetzt und ist schnell mit Software beschrieben. Die Materialkosten sind gering, ESP32 und Mikrofon sind zusammen ab ca. **10€** verfügbar.  
 
-
-...noch in Arbeit.
-
+### Über dieses Wiki
+In diesem Wiki soll Schritt für Schritt erklärt werden, wie Stopify jeden Haushalt vor Lärm schützen kann. Struktur und auch Texte ähneln dem Nokolino- Schimpfolino-Wikis, zur Wiedererkennung, aus Bewährtheitsgründen und natürlich aus Tippfaulheit. Genau wie diese Zeilen. Hehehe.
   
+### Benötigte Software
+* Linux oder Windows (Mac kann mangels Mac nicht getestet werden)    
+* Arduino IDE 1.6.6 oder neuer
+* esp32 core von Espressif
+* Optional: Spectroid (Android) or SpectrumView (IOS) zur Audioanalyse
+
+### Benötigtes Werkzeug
+* Sofern keine Pins man Mikrofon angelötet sind: Lötkolben und Lötzinn
+* Stteckbrett
+* Dupond Stecker
+* USB-Kabel für den ESP32
+
+Und hier gehts [los](Was-kann-Stopify).  
+
+## Inhalt
+  
+[Home](Home)  
+[Was kann Stopify?](Was-kann-Schimpfolino)  
+[Benötige Bauteile](Bauteile)  
 
