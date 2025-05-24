@@ -1,4 +1,4 @@
-# ![Stopify](http://www.nikolairadke.de/stopify/stopify_back_2.jpg)
+# ![Stopify](http://www.nikolairadke.de/stopify/stopify_back_3.jpg)
 Das ist das Wiki zu **Stopify**, dem automatischen Abspielpausierer bei störendem Lärm.  Hier befinden sich alle Informationen zu Bau, Installation und Konfiguration. Das ist alles kein Hexenwerk und für jeden zu schaffen.  
   
 * **24.04.2025** Die Arbeit am Wiki hat begonnen. Nur noch etwas Geduld.   
