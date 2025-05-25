@@ -26,7 +26,7 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie Stopify jeden Haus
 * Optional: Spectroid (Android) or SpectrumView (IOS) zur Audioanalyse
 
 ### Benötigtes Werkzeug
-* Sofern keine Pins man Mikrofon angelötet sind: Lötkolben und Lötzinn
+* Sofern keine Pins am Mikrofon angelötet sind: Lötkolben und Lötzinn
 * Stteckbrett
 * Dupond Stecker
 * USB-Kabel für den ESP32
