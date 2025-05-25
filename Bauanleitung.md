@@ -28,3 +28,7 @@ Out     |34
 AR      |Frei
   
 Wichtig ist, einen ausreichenden **Abstand** zwischen dem **MAX9814** und der **Wifi-Antenne** des Boards einzuhalten. Der ESP32 verwendet **2,4 GHz WiFi**, was energieintensive HF-Signale erzeugt, die sich in hochfrequentem „Pfeifen“ oder „Zirpen“ äußert, besonders wenn das WiFi aktiv ist, z. B. beim Senden. Auf dem Foto der Startseite wurden längere Kabel verwendet. Aber auch der Absand auf dem Board reicht aus, sofern der ESP32 mit Antenne nach außen, wie auf dem Schema abgebildet, eingesteckt wird.  
+
+## Nächster Schritt
+  
+Der Aufbau ist erledigt. Es geht weiter mit der Einrichtung einer [Spotify-App](Spotify-einrichten). 
