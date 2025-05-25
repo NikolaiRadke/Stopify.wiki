@@ -4,4 +4,9 @@ Damit Stopify Zugang zum eignen Spotify-Account hat, muss eine **Spotify-App** e
 
 Verkürzt formuliert braucht es für die Kommunikation drei Codes, die im Stopify-Sketch eingetragen werden müssen: **Client ID**, **Client Secret** und **Refresh-Token**. Die ersten beiden Codes werden kurz nach Einrichtung der App angeziegt, für den dritten Code, den Refresh-Token, ist ein Tool nötig.
 
+Und noch einmal der Hinweis: Das Ganze funktioniert nur mit einem **Premium-Account**.  
+  
 ### Einrichten der Spotify-App
+1. *Spotify for Developers*-Seite unter [https://developer.spotify.com](https://developer.spotify.com) aufrufen.
+2. Oben rechts bei ``` Log in ``` mit den eigenen Benutzerdaten eingeloggen. 
+3. Mit einem Klick, wieder oben rechts, auf den Benutzernamen und anschließend auf ``` Dashboard ``` selbiges aufrufen.
