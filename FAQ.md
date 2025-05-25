@@ -1,16 +1,31 @@
 # FAQ - Häufig gestellte Fragen
 
-### Stopify wirkt mit dem Steckbrett nicht sehr ausgereift.
-Ja, eine Platine und ein Gehäuse sind möglich. Ich würde das auch gerne umsetzten, dazu habe ich aber leider gerade keine Lust.  
-  
-### Stopify löst nicht immer zuverlässig aus. Das ist ja wirlich nicht ausgereift.
-Das stimmt. Audioanalyse ist ein sehr komplexes Thema. Leider kenne ich niemanden, der oder die sich damit wirklich auskennt. Ich freue mich über jede Form von (konstruktiver) Kritik. 
+### „Stopify wirkt mit dem Steckbrett nicht sehr ausgereift.“
+➡️ Ist da noch mehr geplant?**
 
-### Gibt es das Token-Tool auch für Mac?
-Nein. Das kann ich leider mangels Mac nicht erstellen.  
-  
-### Der ESP32 resetet ständig nach dem Upload.
-Das passiert manchmal. Einmal das Kabel ziehen und wieder einstecken hilft wunder, ein Reset nicht.
+Ja, absolut! Eine Platine und ein Gehäuse wären definitiv möglich – und auch wünschenswert.
+Ich würde das gerne umsetzen, aber leider habe dazu gerade keine Lust.  
 
-### Ist die Spotify-Api schrecklich?
-Ja.  
+### „Stopify löst nicht immer zuverlässig aus. Das ist ja wirklich nicht ausgereift!“
+➡️ Woran liegt das?**
+
+Stimmt – die Audioanalyse ist leider kein triviales Thema. Ich bin da selbst kein Profi und kenne 
+leider niemanden, der sich damit wirklich gut auskennt. Ich freue mich aber über jede Form von konstruktiver 
+Kritik oder Mithilfe!
+
+### „Gibt’s das Token-Tool auch für Mac?“
+➡️ Ich hab nur macOS!
+
+Leider nein. Da ich keinen Mac besitze, kann ich das Tool nicht dafür entwickeln.
+Falls jemand helfen möchte: Sehr gern!
+
+## „Mein ESP32 resettet ständig nach dem Upload!“
+➡️ Hilfe?**
+
+Das passiert tatsächlich manchmal. Einfach mal das USB-Kabel kurz abziehen und wieder einstecken – das wirkt oft 
+Wunder. Ein Reset allein hilft meist nicht.
+
+### „Ist die Spotify-API wirklich so schlecht?“
+➡️ Ernsthaft?**
+
+Ja.
