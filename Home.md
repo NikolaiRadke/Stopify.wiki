@@ -38,4 +38,5 @@ Und hier gehts [los](Was-kann-Stopify).
 [Home](Home)  
 [Was kann Stopify?](Was-kann-Schimpfolino)  
 [Bauanleitung](Bauanleitung)  
+[Spotify einrichten](Spotify-einrichten)  
 
