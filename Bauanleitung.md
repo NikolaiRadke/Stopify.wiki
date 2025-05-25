@@ -15,7 +15,8 @@ Das MAX9814 ist gar kein Mikrofon, sondern ein **Verstärker-Chip**, der die Sig
 Mit dem ESP32 wäre es auch gut möglich, ein **I2S-Mikrofon** zu verwenden, was exakter, aber deutlich komplizierter zu programmieren wäre. Für Stopify reicht ein das MAX9814 völlig aus.  
   
 ## Aufbau
-Der Aufbau ist denkbar einfach. Es müssen nur die Pins des Mikrofonboards mit dem ESP32 verbunden werden:
+Der Aufbau ist denkbar einfach. Es müssen nur die Pins des Mikrofonboards mit dem ESP32 verbunden werden:  
+  
 ![Steckbrett](https://www.nikolairadke.de/stopify/stopify_steckbrett.png)  
   
 MAX9814 | ESP32
@@ -26,4 +27,4 @@ Gain    |GND
 Out     |34
 AR      |Frei
   
-Wichtig ist, einen ausreichenden **Abstand** zwischen dem **MAX9814** und der **Wifi-Antenne** des Boards einzuhalten. Der ESP32 verwendet **2,4 GHz WiFi**, was energieintensive HF-Signale erzeugt, die sich in hochfrequentem „Pfeifen“ oder „Zirpen“, besonders wenn das WiFi aktiv ist äußert, z. B. beim Senden. Auf dem Foto der Startseite wurden längere Kabel verwendet. Aber auch der Absand auf dem Board reicht aus, sofern der ESP32 mit Antenne nach außen, wie auf dem Schema abgebildet, eingesteckt wird.  
+Wichtig ist, einen ausreichenden **Abstand** zwischen dem **MAX9814** und der **Wifi-Antenne** des Boards einzuhalten. Der ESP32 verwendet **2,4 GHz WiFi**, was energieintensive HF-Signale erzeugt, die sich in hochfrequentem „Pfeifen“ oder „Zirpen“ äußert, besonders wenn das WiFi aktiv ist, z. B. beim Senden. Auf dem Foto der Startseite wurden längere Kabel verwendet. Aber auch der Absand auf dem Board reicht aus, sofern der ESP32 mit Antenne nach außen, wie auf dem Schema abgebildet, eingesteckt wird.  
