@@ -22,4 +22,5 @@ Die App ist nun eingerichtet. Die nächste Seite *Basic Information* erscheint. 
 ### Refresh-Token erhalten
 1.  **Windows**: Das Programm **spotify_token_tool.exe** im Verzeichnis ``` token_tool/Windows ``` starten.  
    **Linux**: Das Programm **spotify_token_tool** im Verzeichnus ``` token_tool/Linux ``` starten.
-2. 
+2. Ein Browser-Fenster (oder Tab) öffnet sich. Dort die Codes vom Dashboard bei ``` Client-ID ``` and ``` Client-Secret``` eintragen. 
+3. 
