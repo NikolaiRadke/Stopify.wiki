@@ -47,5 +47,6 @@ Und hier gehts [los](Was-kann-Stopify).
 [Stopify einrichten](Stopify-einrichten)  
 [Stopify und Spotify](Stopify-und-Spotify)  
 [Mitmachen!](Mitmachen)  
-
+[Danke](Danke)  
+[FAQ](FAQ)  
   
