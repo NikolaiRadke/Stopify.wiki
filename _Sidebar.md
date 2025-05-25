@@ -6,5 +6,6 @@
 [Home](Home)  
 [Was kann Stopify?](Was-kann-Stopify)  
 [Bauanleitung](Bauanleitung)  
+[Spotify einrichten](Spotify-einrichten)  
   
 *Fotos: Nikolai Radke*  
