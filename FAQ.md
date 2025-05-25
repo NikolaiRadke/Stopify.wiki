@@ -19,7 +19,7 @@ Kritik oder Mithilfe!
 Leider nein. Da ich keinen Mac besitze, kann ich das Tool nicht dafür entwickeln.
 Falls jemand helfen möchte: Sehr gern!
 
-## „Mein ESP32 resettet ständig nach dem Upload!“
+### „Mein ESP32 resettet ständig nach dem Upload!“
 ➡️ Hilfe?**
 
 Das passiert tatsächlich manchmal. Einfach mal das USB-Kabel kurz abziehen und wieder einstecken – das wirkt oft 
