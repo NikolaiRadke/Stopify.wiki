@@ -23,6 +23,14 @@ Damit ist die IDE vorbereitet, um den Stopify-Sketch auf ESP32 laden zu können.
 ### Den Stopify-Sketch vorbereiten
 Dazu werden Client ID, Client Secret und der Refresh-Token benötigt, die im vorherigen Kapitel erzeugt wurden. Der Sketch **Stopify.ino** befindet sich im Verzeichnis  ``` src/Stopify ``` und muss ebenfalls angepasst werden:  
   
-1.
+1. In Zeile 40 bei ``` ssid = ""; ``` die **SSID** des eigenen 2,4 GHz WLANs eintragen.
+2. In Zeile 41 bei ``` password = ""; ``` das **Passwort** eintragen.
+3. In Zeile 44 bei ``` clientId[] = ""; ``` die **Client-ID** aus dem Dashboard eintragen.
+4. In Zeile 45 bei ``` clientSecret[] = ""; ``` das **Client Secret** aus dem Dashboard eintragen.
+5. In Zeile 46 bei `` refreshToken[] = ""; ``` den **Refresh Token** aus dem vom Tool geöffneten Browserfenster eintragen.
+
+Fertig. Die Software ist vorbereitet.
+
+### Den Sketch hochladen
 
 
