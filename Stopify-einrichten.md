@@ -32,5 +32,20 @@ Dazu werden Client ID, Client Secret und der Refresh-Token benötigt, die im vor
 Fertig. Die Software ist vorbereitet.
 
 ### Den Sketch hochladen
+Hierzu sind nur wenige Schritte nötig:  
+  
+1. Unter ``` Werkzeuge > Board > esp32 ```  **ESP32 Dev Module** auswählen. Andere Boards müssen hier natürlich entsprechen ausgewählt werden.  
+2. Den ESP32 via USB mit dem Computer verbinden, sofern noch nicht getan und bei ``` Werkzeuge > Port ``` den entsprechenen Port auswählen.
+3. Mit einem beherzten Klick auf den Upload-Button den Sketch auf den ESP32 laden.
+
+Die IDE sollte nun eifrig arbeiten und Bescheid geben, wenn alles erfolgreich war, wovon selbstverständlich ausgegangen wird...
+
+### Nachprüfung
+Im seriellen Monitor sollte nun angezeigt werden, ob die Verbindung mit dem WLAN erfolgreich war. Wenn nichts zu sehen ist, hilft ein Reset.
+
+## Ausprobieren
+Jetzt kann Stopify getestet werden. Wie das geht, beschreibt das folgende Kapitel [Stopify und Spotify](Stopify-und-Spotify).  
+  
+
 
 
