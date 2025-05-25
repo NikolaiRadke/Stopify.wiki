@@ -10,7 +10,18 @@ Das Dev Kit ist das günstigste und verbreitetste Board. Es hat zwei Kerne, was 
   
 ### MAX9814
 ![MAX9814](https://www.nikolairadke.de/stopify/max9814_2.jpg)  
-Das MAX9814 ist gar kein Mikrofon, sondern ein **Verstärker-Chip**, der die Signale des **Elektret-Kondensator-Mikrofons** verstärkt. Das tut es ganz automatisch, abhängig von der Lautstärke des Eingangsignales. So bleibt das (analoge) Ausgangssignal relativ konstant und kann gut vom ESP32 analysiert werden. Anhand des GAIN-Pins kann die Verstärkung festgelegt werden.
+Das MAX9814 ist gar kein Mikrofon, sondern ein **Verstärker-Chip**, der die Signale des **Elektret-Kondensator-Mikrofons** verstärkt. Das tut es ganz automatisch, abhängig von der Lautstärke des Eingangsignales. So bleibt das (analoge) Ausgangssignal relativ konstant und kann gut vom ESP32 analysiert werden. Anhand des Gain-Pins kann die Verstärkung festgelegt werden. Bei manchen Bezugsquellen müssen die Pins selbst angelötet werden, was aber durchaus zu bewältigen ist.
+  
+Mit dem ESP32 wäre es auch gut möglich, ein **I2S-Mikrofon** zu verwenden, was exakter, aber deutlich komplizierter zu programmieren wäre. Für Stopify reicht ein das MAX9814 völlig aus.  
   
 ## Aufbau
+Der Aufbau ist denkbar einfach. Es müssen nur die Pins des Mikrofonboards mit dem ESP32 verbunden werden:
 ![Steckbrett](https://www.nikolairadke.de/stopify/stopify_steckbrett.png)  
+```
+MAX9814  -> ESP32 
+GND     ->    GND
+Vdd     ->    3V3
+Gain    ->    GND
+Out     ->    34
+AR      ->    Frei
+```  
