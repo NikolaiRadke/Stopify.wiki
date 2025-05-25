@@ -17,11 +17,11 @@ Mit dem ESP32 wäre es auch gut möglich, ein **I2S-Mikrofon** zu verwenden, was
 ## Aufbau
 Der Aufbau ist denkbar einfach. Es müssen nur die Pins des Mikrofonboards mit dem ESP32 verbunden werden:
 ![Steckbrett](https://www.nikolairadke.de/stopify/stopify_steckbrett.png)  
-```
-MAX9814  -> ESP32 
-GND     ->    GND
-Vdd     ->    3V3
-Gain    ->    GND
-Out     ->    34
-AR      ->    Frei
-```  
+  
+MAX9814 | ESP32
+--------|------ 
+GND     |GND
+Vdd     |3V3
+Gain    |GND
+Out     |34
+AR      |Frei
