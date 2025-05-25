@@ -9,5 +9,6 @@
 [Spotify einrichten](Spotify-einrichten)  
 [Stopify einrichten](Stopify-einrichten)  
 [Stopify und Spotify](Stopify-und-Spotify)  
+[Mitmachen!](Mitmachen)  
   
 *Fotos: Nikolai Radke*  
