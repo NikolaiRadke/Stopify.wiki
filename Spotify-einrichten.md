@@ -1,6 +1,6 @@
 # Spotify einrichten
 
-Damit Stopify Zugang zum eignen Spotify-Account hat, muss eine **Spotify-App** erstellt werden. Das ist nicht weiter kompliziert und wird über die *Spotify for Developers*-Seite gemacht. Diese App, nämlich Stopify, kommuniziert mit Spotify über das **OAuth 2**. OAuth 2 ist ein Standard-Protokoll zur Autorisierung. das heißt, eine App kann im Namen eines Nutzers auf bestimmte Daten zugreifen, ohne das Passwort des Nutzers zu kennen. Bei Spotify wäre das z.B. der Zugriff auf die Playlists oder den "Currently Playing"-Track.
+Damit Stopify Zugang zum eignen Spotify-Account hat, muss eine **Spotify-App** erstellt werden. Das ist nicht weiter kompliziert und wird über die *Spotify for Developers*-Seite gemacht. Diese App, nämlich Stopify, kommuniziert mit dem eigenen Spotify-Account über das **OAuth 2**. OAuth 2 ist ein Standard-Protokoll zur Autorisierung. das heißt, eine App kann im Namen eines Nutzers auf bestimmte Daten zugreifen, ohne das Passwort des Nutzers zu kennen. Bei Spotify wäre das z.B. der Zugriff auf die Playlists oder den "Currently Playing"-Track.
 
 Verkürzt formuliert braucht es für die Kommunikation drei Codes, die im Stopify-Sketch eingetragen werden müssen: **Client ID**, **Client Secret** und **Refresh-Token**. Die ersten beiden Codes werden kurz nach Einrichtung der App angeziegt, für den dritten Code, den Refresh-Token, ist ein Tool nötig.
 
@@ -10,3 +10,7 @@ Und noch einmal der Hinweis: Das Ganze funktioniert nur mit einem **Premium-Acco
 1. *Spotify for Developers*-Seite unter [https://developer.spotify.com](https://developer.spotify.com) aufrufen.
 2. Oben rechts bei ``` Log in ``` mit den eigenen Benutzerdaten eingeloggen. 
 3. Mit einem Klick, wieder oben rechts, auf den Benutzernamen und anschließend auf ``` Dashboard ``` selbiges aufrufen.
+4. Bei ``` Create app ``` zur Erstellungsmaske gelangen.
+5. Der App bei ``` App name ```einen Namen geben. Vielleicht ganz originell *Stopify* nennen?
+6. Eine Beschreibung bei ``` App description ``` hinzufügen. Pflichtfeld.
+7. In das Feld ``` Redirect URL ``` **http://localhost:8080/callback**. Wichtig!
