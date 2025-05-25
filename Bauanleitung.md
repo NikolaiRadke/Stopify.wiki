@@ -25,3 +25,5 @@ Vdd     |3V3
 Gain    |GND
 Out     |34
 AR      |Frei
+  
+Wichtig ist, einen ausreichenden **Abstand** zwischen dem **MAX9814** und der **Wifi-Antenne** des Boards einzuhalten. Der ESP32 verwendet **2,4 GHz WiFi**, was energieintensive HF-Signale erzeugt, die sich in hochfrequentem „Pfeifen“ oder „Zirpen“, besonders wenn das WiFi aktiv ist äußert, z. B. beim Senden. Auf dem Foto der Startseite wurden längere Kabel verwendet. Aber auch der Absand auf dem Board reicht aus, sofern der ESP32 mit Antenne nach außen, wie auf dem Schema abgebildet, eingesteckt wird.  
