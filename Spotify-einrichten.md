@@ -13,4 +13,4 @@ Und noch einmal der Hinweis: Das Ganze funktioniert nur mit einem **Premium-Acco
 4. Bei ``` Create app ``` zur Erstellungsmaske gelangen.
 5. Der App bei ``` App name ```einen Namen geben. Vielleicht ganz originell *Stopify* nennen?
 6. Eine Beschreibung bei ``` App description ``` hinzufügen. Pflichtfeld.
-7. In das Feld ``` Redirect URL ``` **http://localhost:8080/callback**. Wichtig!
+7. In das Feld ``` Redirect URL ``` **http&#58;&#47;&#47;localhost:8080/callback**. Wichtig!
