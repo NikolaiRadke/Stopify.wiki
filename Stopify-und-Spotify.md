@@ -15,7 +15,7 @@ Es gibt noch etliche weitere Konstanten. Z.B. kann die FFT mit einem anderen Fen
 
 ## Wie geht's weiter?
   
-Das zeigt das nächste Kapitel [Mitmachen](Mitmachen).
+Das zeigt das nächste Kapitel [Mitmachen!](Mitmachen).
 
   
 
