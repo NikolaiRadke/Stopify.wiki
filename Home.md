@@ -8,7 +8,7 @@ Das ist das Wiki zu **Stopify**, dem automatischen Abspielpausierer bei störend
  
 Ah! Endlich Zeit für sich mit einem Hörbuch und zack - nebenan bei Paschulkes wird wieder gesägt. Und gebohrt und gesaugt. War ja klar. Da heißt es wieder Handy raus, auf Pause stellen, warten bis die Nachbarn fertig sind, mühsam die alte Position suchen und weiter hören. Bis wieder gelärmt wird. Lästig. Kann das nicht automatisiert werden? 
 
-Stopify misst ständig die Umgebungsgeräuische auf bestimmte Frequenzen, die genau solche Geräte erzeugen, und schaltet Spotify auf Pause. Wenn wieder Ruhe einkehrt, wird an die alte Position zurück gespult und die Ausgabe fortgesetzt. 
+Stopify misst ständig die Umgebungsgeräusche auf **bestimmte Frequenzen**, die genau solche Geräte erzeugen, und schaltet Spotify auf Pause. Wenn wieder Ruhe einkehrt, wird an die alte Position zurück gespult und die Ausgabe fortgesetzt. 
   
 ![Stopify](http://www.nikolairadke.de/stopify/stopify_3.jpg)
 
