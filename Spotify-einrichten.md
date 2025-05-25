@@ -27,6 +27,6 @@ Die App ist nun eingerichtet. Die nächste Seite *Basic Information* erscheint. 
 4. Der Verknüpfung der App mit dem Account mit einem Klick auf ``` Ich stimme zu``` zustimmen.
 5. Der **Refresh-Token** wird nun angezeigt und kann in den **Sketch** eingetragen werden. 
 
-## Nächster Schritt
+## Und weiter
 Wie der **Client ID**, **Client Secret** und **Refresh-Token** in den Sketch kommen, wird [hier](Stopfiy-einrichten) erklärt.
 
