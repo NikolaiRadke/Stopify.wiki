@@ -22,9 +22,9 @@ Die App ist nun eingerichtet. Die nächste Seite *Basic Information* erscheint. 
 ### Refresh-Token erhalten
 1.  **Windows**: Das Programm **spotify_token_tool.exe** im Verzeichnis ``` token_tool/Windows ``` starten.  
    **Linux**: Das Programm **spotify_token_tool** im Verzeichnus ``` token_tool/Linux ``` starten.
-2. Ein Browser-Fenster (oder Tab) öffnet sich. Dort die Codes vom Dashboard bei ``` Client-ID ``` and ``` Client-Secret``` eintragen und auf ``` Log in bei Spotify``` klicken. 
+2. Ein Browser-Fenster (oder Tab) öffnet sich. Dort die Codes vom Dashboard bei ``` Client-ID ``` and ``` Client-Secret``` eintragen und auf ``` Log in bei Spotify ``` klicken. 
 3. Sofern noch nicht eingeloggt wurde, jetzt in den persönlichen Account einloggen.
-4. Der Verknüpfung der App mit dem Account mit einem Klick auf ``` Ich stimme zu``` zustimmen.
+4. Der Verknüpfung der App mit dem Account mit einem Klick auf ``` Ich stimme zu ``` zustimmen.
 5. Der **Refresh-Token** wird nun angezeigt und kann in den **Sketch** eingetragen werden. 
 
 ## Und weiter
