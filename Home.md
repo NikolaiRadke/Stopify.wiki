@@ -31,6 +31,10 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie Stopify jeden Haus
 * Dupond Stecker
 * USB-Kabel für den ESP32
 
+### Ebenfalls notwendig
+* Spotify **Premium**-Account
+* 2,4 GHz WLAN
+  
 Und hier gehts [los](Was-kann-Stopify).  
 
 ## Inhalt
