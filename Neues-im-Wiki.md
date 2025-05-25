@@ -4,4 +4,5 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2025 
   
+* **25.04.2025** Das Wiki ist fertig! Jetzt folgt die Fehlersuche. Hurra.   
 * **24.04.2025** Die Arbeit am Wiki hat begonnen. Nur noch etwas Geduld.
