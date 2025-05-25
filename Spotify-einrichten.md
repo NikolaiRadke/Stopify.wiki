@@ -28,5 +28,5 @@ Die App ist nun eingerichtet. Die nächste Seite *Basic Information* erscheint. 
 5. Der **Refresh-Token** wird nun angezeigt und kann in den **Sketch** eingetragen werden. 
 
 ## Und weiter
-Wie der **Client ID**, **Client Secret** und **Refresh-Token** in den Sketch kommen, wird [hier](Stopfiy-einrichten) erklärt.
+Wie der **Client ID**, **Client Secret** und **Refresh-Token** in den Sketch kommen, wird [hier](Stopify-einrichten) erklärt.
 
