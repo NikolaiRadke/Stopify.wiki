@@ -10,6 +10,7 @@ Das Dev Kit ist das günstigste und verbreitetste Board. Es hat zwei Kerne, was 
   
 ### MAX9814
 ![MAX9814](https://www.nikolairadke.de/stopify/max9814_2.jpg)  
+Das MAX9814 ist gar kein Mikrofon, sondern ein **Verstärker-Chip**, der die Signale des **Elektret-Kondensator-Mikrofons** verstärkt. Das tut es ganz automatisch, abhängig von der Lautstärke des Eingangsignales. So bleibt das (analoge) Ausgangssignal relativ konstant und kann gut vom ESP32 analysiert werden. Anhand des GAIN-Pins kann die Verstärkung festgelegt werden.
   
 ## Aufbau
 ![Steckbrett](https://www.nikolairadke.de/stopify/stopify_steckbrett.png)  
