@@ -13,7 +13,7 @@ Und noch einmal der Hinweis: Das Ganze funktioniert nur mit einem **Premium-Acco
 4. Bei ``` Create app ``` zur Erstellungsmaske gelangen.
 5. Der App bei ``` App name ```einen Namen geben. Vielleicht ganz originell *Stopify* nennen?
 6. Eine Beschreibung bei ``` App description ``` hinzufügen. Pflichtfeld.
-7. In das Feld ``` Redirect URL ``` **http://127.0.0.1:8888/callback** eintragen und ``` Add ``` drücken.  
+7. In das Feld ``` Redirect URL ``` **`http://127.0.0.1:8888/callback`** eintragen und ``` Add ``` drücken.  
 8. Einen Haken setzten und den Spotify's Developer Terms of Service zustimmen.  
 9. ``` Save ``` klicken.
 
