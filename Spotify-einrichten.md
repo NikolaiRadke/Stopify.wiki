@@ -18,3 +18,8 @@ Und noch einmal der Hinweis: Das Ganze funktioniert nur mit einem **Premium-Acco
 9. ``` Save ``` klicken.
 
 Die App ist nun eingerichtet. Die nächste Seite *Basic Information* erscheint. Es wird die **Client ID** angezeigt und mit einem Klick auf ``` View client secret ``` auch das **Client Secret**. Seite geöffnet lassen.  
+  
+### Refresh-Token erhalten
+1.  **Windows**: Das Programm **spotify_token_tool.exe** im Verzeichnis ``` token_tool/Windows ``` starten.  
+   **Linux**: Das Programm **spotify_token_tool** im Verzeichnus ``` token_tool/Linux ``` starten.
+2. 
