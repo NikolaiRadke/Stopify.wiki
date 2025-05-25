@@ -7,5 +7,6 @@
 [Was kann Stopify?](Was-kann-Stopify)  
 [Bauanleitung](Bauanleitung)  
 [Spotify einrichten](Spotify-einrichten)  
+[Stopify einrichten](Stopify-einrichten)
   
 *Fotos: Nikolai Radke*  
