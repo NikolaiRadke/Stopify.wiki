@@ -41,7 +41,7 @@ Hierzu sind nur wenige Schritte nötig:
 Die IDE sollte nun eifrig arbeiten und Bescheid geben, wenn alles erfolgreich war, wovon selbstverständlich ausgegangen wird...
 
 ### Nachprüfung
-Im **seriellen Monitor** sollte nun angezeigt werden, ob die Verbindung mit dem WLAN erfolgreich war. Wenn nichts zu sehen ist, hilft ein Reset.
+Im **seriellen Monitor**, der Button in der IDE oben rechts, sollte nun angezeigt werden, ob die Verbindung mit dem WLAN erfolgreich war. Wenn nichts zu sehen ist, hilft ein Reset.
 
 ## Ausprobieren
 Jetzt kann Stopify getestet werden. Wie das geht, beschreibt das folgende Kapitel [Stopify und Spotify](Stopify-und-Spotify).  
