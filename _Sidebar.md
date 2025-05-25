@@ -10,5 +10,7 @@
 [Stopify einrichten](Stopify-einrichten)  
 [Stopify und Spotify](Stopify-und-Spotify)  
 [Mitmachen!](Mitmachen)  
+[Danke](Danke)  
+[FAQ](FAQ)  
   
 *Fotos: Nikolai Radke*  
