@@ -9,7 +9,7 @@ Zunächst muss die **Unterstützung für den ESP32** installiert werden:
 2. Auf das Symbol hinter ``` Zusätzliche Bordverwalter-URLs ``` klicken.  
 3. Folgende URL eintragen: ``` https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json ```.  
 4. Auf ``` OK ``` klicken.  
-5. Nun ``` Werkeuge > Board > Board-Verwaltung ``` öffnen.  
+5. Nun ``` Werkzeuge > Board > Board-Verwaltung ``` öffnen.  
 6. In der Liste ``` esp32 by Espressif Systems ``` auswählen und auf ``` Installieren ``` klicken.
 
 Anschließend müssen noch die benötigten **Bibliotheken** installiert werden:  
@@ -22,9 +22,9 @@ Jetzt ist die IDE vorbereitet, um den Stopify-Sketch auf ESP32 laden zu können.
 
 ### Den Stopify-Sketch vorbereiten
 Dazu werden die folgenden Zugangsdaten benötigt (siehe vorheriges Kapitel):
-* Client ID
-* Client Secret
-* Refresh Token
+* **Client ID**
+* **Client Secret**
+* **Refresh Token**
   
 Der Sketch **Stopify.ino** befindet sich im Verzeichnis  ``` src/Stopify ``` und muss an folgenden Stellen angepasst werden:  
   
@@ -37,19 +37,21 @@ Der Sketch **Stopify.ino** befindet sich im Verzeichnis  ``` src/Stopify ``` und
 Fertig. Damit ist die Software vorbereitet.
 
 ### Den Sketch hochladen
-Hierzu sind nur wenige Schritte nötig:  
+Nur noch ein paar letzte Schritte:
   
-1. Unter ``` Werkzeuge > Board > esp32 ```  **ESP32 Dev Module** auswählen. Andere Boards müssen hier natürlich entsprechen ausgewählt werden.  
-2. Den ESP32 via USB mit dem Computer verbinden, sofern noch nicht getan und bei ``` Werkzeuge > Port ``` den entsprechenen Port auswählen.
-3. Mit einem beherzten Klick auf den Upload-Button den Sketch auf den ESP32 laden.
+1. Unter ``` Werkzeuge > Board > esp32 ```  **ESP32 Dev Module** auswählen. Andere Boards müssen hier natürlich entsprechend ausgewählt werden.  
+2. Den ESP32 per USB mit dem Computer verbinden, sofern noch nicht getan-
+3. Unter ``` Werkzeuge > Port ``` den richtigen **COM-** bzw. USB-Port** auswählen.
+3. Mit einem beherzten Klick auf den Upload-Button (Pfeil nach rechts) den Sketch auf den ESP32 laden.
 
-Die IDE sollte nun eifrig arbeiten und Bescheid geben, wenn alles erfolgreich war, wovon selbstverständlich ausgegangen wird...
+Die IDE sollte nun fleißig kompilieren und den Sketch hochladen. Wenn alles geklappt hat, erscheint eine Erfolgsmeldung – was wir natürlich einfach mal erwarten. 😉
 
 ### Nachprüfung
-Im **seriellen Monitor**, der Button in der IDE oben rechts, sollte nun angezeigt werden, ob die Verbindung mit dem WLAN erfolgreich war. Wenn nichts zu sehen ist, hilft ein Reset.
+Öffne den **seriellen Monitor** (oben rechts in der Arduino-IDE), um zu prüfen, ob die Verbindung mit dem WLAN erfolgreich war.
+Wenn nichts angezeigt wird: **Reset-Button auf dem ESP32** drücken.
 
 ## Ausprobieren
-Jetzt kann Stopify getestet werden. Wie das geht, beschreibt das folgende Kapitel [Stopify und Spotify](Stopify-und-Spotify).  
+Jetzt kann Stopify getestet werden! Wie genau das geht, steht im nächsten Kapitel [Stopify und Spotify](Stopify-und-Spotify).  
   
 
 
