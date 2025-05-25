@@ -34,6 +34,7 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie Stopify jeden Haus
 ### Ebenfalls notwendig
 * Spotify **Premium**-Account
 * 2,4 GHz WLAN
+* Lärm zum Testen
   
 Und hier gehts [los](Was-kann-Stopify).  
 
@@ -45,4 +46,6 @@ Und hier gehts [los](Was-kann-Stopify).
 [Spotify einrichten](Spotify-einrichten)   
 [Stopify einrichten](Stopify-einrichten)  
 [Stopify und Spotify](Stopify-und-Spotify)  
+[Mitmachen!](Mitmachen)  
+
   
