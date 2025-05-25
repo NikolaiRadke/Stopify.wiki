@@ -9,7 +9,7 @@ Stopify misst zwischen 3000 und 4000 Hz, also 3500 Hz einstellen und grässlich 
 Wer mag, kann nun das Werkezeug hervorholen und zum Leid der Nachbarn, die solch ein edles Tool nicht haben, Stopify ausgiebig testen. Um einen anderen Standort zu wählen, kann Stopify mit einer **Powerbank** versorgt werden, hauptsache in Reichweite des WLANs.  
 
 ## Eigene Anpassungen
-Auch Stopify kann konfiguriert werden. Im Sektch befinden sich einige Konstanten, mit denen Stopify an die individuellen Bedürfnisse angepasst werden kann:
+Auch Stopify kann konfiguriert werden. Im Sektch befinden sich einige Konstanten, mit denen Stopify an die individuellen Bedürfnisse angepasst werden kann. Das zu analysierende Band wird in Zeile 29 bei **LOW_FREQ** und Zeile 30 bei **HIGH_FREQ** definiert. Wenn höhere Frequenzen betrachtet werden sollen, muss in Zeile 27 **SAMPLING_FREQ** angepasst werden. Dabei muss jedoch beachtet werden, dass der Wert doppelt so hoch wie **HIGH_FREQ** sein muss (Nyquist-Theorem)! Die Empfindlichkeit kann in Zeile 28 mit **THRESHOLD** eingestellt werden.
 
   
 
