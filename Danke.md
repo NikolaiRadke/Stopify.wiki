@@ -13,6 +13,7 @@ Verwendete Ressourcen:
 - **arduinoFFT library** - von Enrique Condes  
 - **ChatGPT** - [OpenAI](https://chatopenai.de/)
 - **Gimp 2.10.32** - [Gimp](https://www.gimp.org)
+- **Fritzing 0.9.6** - [Fritzing](https://fritzing.org)
 - **Spectroid** - [Playstore](https://play.google.com/store/apps/details?id=org.intoorbit.spectrum&hl=de)
  
 ## Offene Fragen?
