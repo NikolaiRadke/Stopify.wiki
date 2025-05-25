@@ -44,4 +44,5 @@ Und hier gehts [los](Was-kann-Stopify).
 [Bauanleitung](Bauanleitung)  
 [Spotify einrichten](Spotify-einrichten)   
 [Stopify einrichten](Stopify-einrichten)  
+[Stopify und Spotify](Stopify-und-Spotify)  
   
