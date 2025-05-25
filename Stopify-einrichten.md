@@ -27,7 +27,7 @@ Dazu werden Client ID, Client Secret und der Refresh-Token benötigt, die im vor
 2. In Zeile 41 bei ``` password = ""; ``` das **Passwort** eintragen.
 3. In Zeile 44 bei ``` clientId[] = ""; ``` die **Client-ID** aus dem Dashboard eintragen.
 4. In Zeile 45 bei ``` clientSecret[] = ""; ``` das **Client Secret** aus dem Dashboard eintragen.
-5. In Zeile 46 bei `` refreshToken[] = ""; ``` den **Refresh Token** aus dem vom Tool geöffneten Browserfenster eintragen.
+5. In Zeile 46 bei ``` refreshToken[] = ""; ``` den **Refresh Token** aus dem vom Tool geöffneten Browserfenster eintragen.
 
 Fertig. Die Software ist vorbereitet.
 
