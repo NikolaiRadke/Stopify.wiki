@@ -4,5 +4,6 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2025 
   
+* **26.04.2025** Spotify hat über Nacht von OAuth2 auf OAuth2 mit PKCE umgestellt. Alles überarbeitet. Uff.     
 * **25.04.2025** Das Wiki ist fertig! Jetzt folgt die Fehlersuche. Hurra.   
 * **24.04.2025** Die Arbeit am Wiki hat begonnen. Nur noch etwas Geduld.
