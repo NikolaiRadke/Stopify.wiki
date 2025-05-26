@@ -10,7 +10,7 @@ Stopify misst zwischen 3000 und 4000 Hz, also 3500 Hz einstellen und grässlich 
 Wer mag, kann nun das Werkezeug hervorholen und zum Leid der Nachbarn, die nicht über solch ein edles Tool verfügen, Stopify ausgiebig testen. Um einen anderen Standort zu wählen, kann Stopify mit einer **Powerbank** versorgt werden, Hauptsache in Reichweite des WLANs.  
 
 ### Eigene Anpassungen
-Stopify ist flexibel und kann auf eigene Bedürfnisse angepasst werden. Das zu analysierende Band wird in Zeile 29 bei **LOW_FREQ** und Zeile 30 bei **HIGH_FREQ** definiert. Wenn höhere Frequenzen betrachtet werden sollen, muss in Zeile 27 **SAMPLING_FREQ** angepasst werden. Dabei muss jedoch beachtet werden, dass der Wert doppelt so hoch wie **HIGH_FREQ** sein muss (Nyquist-Theorem)! Die Empfindlichkeit kann in Zeile 28 mit **THRESHOLD** eingestellt werden.  
+Stopify ist flexibel und kann auf eigene Bedürfnisse angepasst werden. Das zu analysierende Band wird in Zeile 30 bei **LOW_FREQ** und Zeile 31 bei **HIGH_FREQ** definiert. Wenn höhere Frequenzen betrachtet werden sollen, muss in Zeile 28 **SAMPLING_FREQ** angepasst werden. Dabei muss jedoch beachtet werden, dass der Wert doppelt so hoch wie **HIGH_FREQ** sein muss (Nyquist-Theorem)! Die Empfindlichkeit kann in Zeile 29 mit **THRESHOLD** eingestellt werden.  
   
 Es gibt noch etliche weitere Konstanten. Z.B. kann die FFT mit einem anderen Fenster (statt Hann) versehen, die Anzahl der Samples pro Sekunde oder die Anzahl der nötigen Spitzenwerte zum Auslösen der Pause verändert werden. Diese Feinjustierungen gehen tiefer ins Thema DSP (Digitale Signalverarbeitung) und würden an dieser Stelle zu weit führen – wer Lust hat, darf aber gern eintauchen!
   
