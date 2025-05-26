@@ -13,7 +13,7 @@ Stopify misst ständig die Umgebungsgeräusche auf **bestimmte Frequenzen**, die
 ![Stopify](http://www.nikolairadke.de/stopify/stopify_3.jpg)
 
 ### Voraussetzungen
-Um Spotify mit eigenen Apps und Geräten steuern zu können, ist ein Zugriff auf die hauseigene Programmierschnittstelle, die API, notwendig. Das funktioniert allerdings nur mit einem **Premium-Account** - die freie Variante erlaubt das leider nicht. Stopify wird auf einem Steckbrett zusammengesetzt und ist schnell mit Software beschrieben. Die Materialkosten sind gering. ESP32 und Mikrofon sind zusammen ab ca. **10€** verfügbar.  
+Um Spotify mit eigenen Apps und Geräten steuern zu können, ist ein Zugriff auf die hauseigene Programmierschnittstelle, die API, notwendig. Das funktioniert allerdings nur mit einem **Premium-Account** - die freie Variante erlaubt das leider nicht. Stopify wird auf einem Steckbrett zusammengesetzt und ist schnell mit Software beschrieben. Die Materialkosten sind gering. ESP32 und Mikrofon sind zusammen ab ca. **10 €** verfügbar.  
 
 ### Über dieses Wiki
 In diesem Wiki soll Schritt für Schritt erklärt werden, wie Stopify jeden Haushalt vor Lärm schützen kann. Struktur und Texte ähneln dem Nokolino-/Schimpfolino-Wiki, zur Wiedererkennung, aus Gründen der Bewährtheit und natürlich aus Tippfaulheit. Genau wie diese Zeilen. Hehehe.
