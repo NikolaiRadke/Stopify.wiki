@@ -1,8 +1,8 @@
 # Spotify einrichten
 
-Damit Stopify Zugang zum eignen Spotify-Account hat, muss eine **Spotify-App** erstellt werden. Das ist nicht weiter kompliziert und wird über die *Spotify for Developers*-Seite gemacht. Diese App, nämlich Stopify, kommuniziert mit dem eigenen Spotify-Account über das **OAuth 2**. OAuth 2 ist ein Standard-Protokoll zur Autorisierung. das heißt, eine App kann im Namen eines Nutzers auf bestimmte Daten zugreifen, ohne das Passwort des Nutzers zu kennen. Bei Spotify wäre das z.B. der Zugriff auf die Playlists oder den "Currently Playing"-Track. Keine Sorge, all das muss nur ein einziges Mal gemacht werden.  
+Damit Stopify Zugang zum eignen Spotify-Account hat, muss eine **Spotify-App** erstellt werden. Das ist nicht weiter kompliziert und wird über die *Spotify for Developers*-Seite gemacht. Diese App, nämlich Stopify, kommuniziert mit dem eigenen Spotify-Account über das **OAuth mit PKCE. OAuth 2 ist ein Standard-Protokoll zur Autorisierung. das heißt, eine App kann im Namen eines Nutzers auf bestimmte Daten zugreifen, ohne das Passwort des Nutzers zu kennen. Bei Spotify wäre das z.B. der Zugriff auf die Playlists oder den "Currently Playing"-Track. PKCE (gesprochen *Pixie*) bedeutet *Code Flow für Public Clients* und macht Clients sicherer, deren Code einsehbar ist. Keine Sorge, all das muss nur ein einziges Mal gemacht werden.  
 
-Verkürzt formuliert braucht es für die Kommunikation drei Codes, die im Stopify-Sketch eingetragen werden müssen: **Client ID**, **Client Secret** und **Refresh-Token**. Die ersten beiden Codes werden kurz nach Einrichtung der App angeziegt, für den dritten Code, den Refresh-Token, ist ein Tool nötig.
+Verkürzt formuliert braucht es für die Kommunikation zwei Codes, die im Stopify-Sketch eingetragen werden müssen: **Client ID** und **Refresh-Token**. Der erste Code, die Client-ID, wird kurz nach Einrichtung der App angeziegt, für den zweitem Code, den Refresh-Token, ist ein Tool nötig.
 
 Und noch einmal der Hinweis: Das Ganze funktioniert nur mit einem **Premium-Account**.  
   
@@ -17,7 +17,7 @@ Und noch einmal der Hinweis: Das Ganze funktioniert nur mit einem **Premium-Acco
 8. Einen Haken setzten und den Spotify's Developer Terms of Service zustimmen.  
 9. ``` Save ``` klicken.
 
-Die App ist nun eingerichtet. Die nächste Seite *Basic Information* erscheint. Es wird die **Client ID** angezeigt und mit einem Klick auf ``` View client secret ``` auch das **Client Secret**. Seite geöffnet lassen.  
+Die App ist nun eingerichtet. Die nächste Seite *Basic Information* erscheint. Es wird die **Client ID** angezeigt. Seite geöffnet lassen.  
   
 ### Refresh-Token erhalten
 1.  **Windows**: Das Programm **spotify_token_tool.exe** im Verzeichnis ``` token_tool/Windows ``` starten.  
@@ -28,5 +28,5 @@ Die App ist nun eingerichtet. Die nächste Seite *Basic Information* erscheint. 
 5. Der **Refresh-Token** wird nun angezeigt und kann in den **Sketch** eingetragen werden. 
 
 ## Und weiter
-Wie der **Client ID**, **Client Secret** und **Refresh-Token** in den Sketch kommen, wird [hier](Stopify-einrichten) erklärt.
+Wie der **Client ID** und **Refresh-Token** in den Sketch kommen, wird [hier](Stopify-einrichten) erklärt.
 
