@@ -2,7 +2,7 @@
 
 Damit Stopify Zugang zum eignen Spotify-Account hat, muss eine **Spotify-App** erstellt werden, auf die Stopify Zugriff hat. Das ist nicht weiter kompliziert und wird über die *Spotify for Developers*-Seite gemacht. Diese App, nämlich Stopify, kommuniziert über **OAuth 2 mit PKCE** mit dem eigenen Spotify-Account. **OAuth 2** ist ein Standard-Protokoll zur Autorisierung. Das heißt, eine App kann im Namen eines Nutzers auf bestimmte Daten zugreifen, ohne das Passwort des Nutzers zu kennen. Bei Spotify wäre das z.B. der Zugriff auf die Playlists oder den "Currently Playing"-Track. **PKCE** (gesprochen *Pixie*) bedeutet *Proof Key for Code Exchange* und macht Clients sicherer, deren Code einsehbar ist. Keine Sorge, all das muss nur ein einziges Mal gemacht werden.  
 
-Verkürzt formuliert braucht es für die Kommunikation zwei Codes, die im Stopify-Sketch eingetragen werden müssen: **Client ID** und **Refresh-Token**. Der erste Code, die Client-ID, wird kurz nach Einrichtung der App angeziegt, für den zweitem Code, den Refresh-Token, ist ein Tool nötig.
+Verkürzt formuliert braucht es für die Kommunikation zwei Codes, die im Stopify-Sketch eingetragen werden müssen: **Client ID** und **Refresh-Token**. Der erste Code, die Client-ID, wird kurz nach Einrichtung der App angezeigt, für den zweiten Code, den Refresh-Token, ist ein Tool nötig.
 
 Und noch einmal der Hinweis: Das Ganze funktioniert nur mit einem **Premium-Account**.  
   
