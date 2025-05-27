@@ -41,7 +41,7 @@ Und hier gehts [los](Was-kann-Stopify).
 ## Inhalt
   
 [Home](Home)  
-[Was kann Stopify?](Was-kann-Schimpfolino)  
+[Was kann Stopify?](Was-kann-Stopify)  
 [Bauanleitung](Bauanleitung)  
 [Spotify einrichten](Spotify-einrichten)   
 [Stopify einrichten](Stopify-einrichten)  
