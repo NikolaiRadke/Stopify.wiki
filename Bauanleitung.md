@@ -1,6 +1,6 @@
 # Bauanleitung
 
-Stopify ist in wenigen Minuten zusammengebaut, da das Gadget besteht nur aus zwei Komponenten besteht: dem Mikrocontroller-Board und dem Mikrofon.
+Stopify ist in wenigen Minuten zusammengebaut, da das Gadget nur aus zwei Komponenten besteht: dem Mikrocontroller-Board und dem Mikrofon.
 
 ### ESP32
 ![ESP32](https://www.nikolairadke.de/stopify/esp32_2.jpg)  
