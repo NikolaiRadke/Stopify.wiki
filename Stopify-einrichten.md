@@ -1,6 +1,6 @@
 # Stopify einrichten
 
-Diese Anleitung ist für die **Arduino-IDE** ausgelegt. Wer etwas anderes verwendet, sollte sich aber schnell zurecht finden und kennt sich in der Regel ohnehin bereits aus.
+Diese Anleitung ist für die **Arduino-IDE** ausgelegt. Wer etwas anderes verwendet, sollte sich aber schnell zurechtfinden und kennt sich in der Regel ohnehin bereits aus.
 
 ### Arduino IDE vorbereiten
 Zunächst muss die **Unterstützung für den ESP32** installiert werden:
