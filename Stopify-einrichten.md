@@ -38,8 +38,8 @@ Fertig. Damit ist die Software vorbereitet.
 Nur noch ein paar letzte Schritte:
   
 1. Unter ``` Werkzeuge > Board > esp32 ```  **ESP32 Dev Module** auswählen. Andere Boards müssen hier natürlich entsprechend ausgewählt werden.  
-2. Den ESP32 per USB mit dem Computer verbinden, sofern noch nicht getan-
-3. Unter ``` Werkzeuge > Port ``` den richtigen **COM-** bzw. USB-Port** auswählen.
+2. Den ESP32 per USB mit dem Computer verbinden, sofern noch nicht getan.
+3. Unter ``` Werkzeuge > Port ``` den richtigen **COM-** bzw. **USB-Port** auswählen.
 3. Mit einem beherzten Klick auf den Upload-Button (Pfeil nach rechts) den Sketch auf den ESP32 laden.
 
 Die IDE sollte nun fleißig kompilieren und den Sketch hochladen. Wenn alles geklappt hat, erscheint eine Erfolgsmeldung – was wir natürlich einfach mal erwarten. 😉
