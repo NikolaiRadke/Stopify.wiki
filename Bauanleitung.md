@@ -4,7 +4,7 @@ Stopify ist in wenigen Minuten zusammengebaut, da das Gadget nur aus zwei Kompon
 
 ### ESP32
 ![ESP32](https://www.nikolairadke.de/stopify/esp32_2.jpg)  
-Der ESP32 ist die Grundlage von Stopify. Es gibt unzählige Varianten - eine Übersicht liefert z.B. [Make 2/25](https://www.heise.de/select/make/2025/2/2503416181226110607). Da Stopify günstig und einfach aufgebaut sein soll, kommt hier das absolute Standardmodell zum Einsatz: **ESP32 Dev Kit**, genauer gesagt das Board mit **WROOM-Modul** und **XTensa LX6** Hauptprozessor. Das ist genau das Board, das als erstes erscheint, wenn nach *ESP32* gegoogelt.  
+Der ESP32 ist die Grundlage von Stopify. Es gibt unzählige Varianten - eine Übersicht liefert z.B. [Make 2/25](https://www.heise.de/select/make/2025/2/2503416181226110607). Da Stopify günstig und einfach aufgebaut sein soll, kommt hier das absolute Standardmodell zum Einsatz: **ESP32 Dev Kit**, genauer gesagt das Board mit **WROOM-Modul** und **XTensa LX6** Hauptprozessor. Das ist genau das Board, das als erstes erscheint, wenn *ESP32* gegoogelt wird.  
   
 Das Dev Kit ist das günstigste und am weitesten verbreitete ESP32-Board. Es verfügt über **zwei Kerne**, was wichtig ist, da die Audioanalyse mittels FFT rechenintensiv ist und daher einen eigenen Kern benötiogt. Natütrlich gibt es auch kleinere und modernere Boards, um Stopify kompakter zu machen. Diese sollten dann auf dem **ESP32-S3** basieren. Wichtig: Der Pin für das Mikrofon muss im Sketch entsprechend angepasst werden.  
   
