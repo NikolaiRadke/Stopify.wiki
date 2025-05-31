@@ -27,10 +27,10 @@ Dazu werden die folgenden Zugangsdaten benötigt (siehe vorheriges Kapitel):
   
 Der Sketch **Stopify.ino** befindet sich im Verzeichnis  ``` src/Stopify ``` und muss an folgenden Stellen angepasst werden:  
   
-1. Zeile 41: bei ``` ssid = ""; ``` die **SSID** des eigenen 2,4 GHz WLANs.
-2. Zeile 42: bei ``` password = ""; ``` das **Passwort**.
-3. Zeile 45: bei ``` clientId[] = ""; ``` die **Client-ID** aus dem Dashboad.
-4. Zeile 46: bei ``` refreshToken[] = ""; ``` den **Refresh Token** aus dem vom Tool geöffneten Browserfenster.
+1. Zeile 43: bei ``` ssid = ""; ``` die **SSID** des eigenen 2,4 GHz WLANs.
+2. Zeile 44: bei ``` password = ""; ``` das **Passwort**.
+3. Zeile 47: bei ``` clientId[] = ""; ``` die **Client-ID** aus dem Dashboad.
+4. Zeile 48: bei ``` refreshToken[] = ""; ``` den **Refresh Token** aus dem vom Tool geöffneten Browserfenster.
 
 Fertig. Damit ist die Software vorbereitet.
 
