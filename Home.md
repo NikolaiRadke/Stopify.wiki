@@ -1,7 +1,7 @@
 # ![Stopify](http://www.nikolairadke.de/stopify/stopify_back_3.jpg)
 Das ist das Wiki zu **Stopify**, dem automatischen Abspielpausierer bei störendem Lärm.  Hier befinden sich alle Informationen zu Bau, Installation und Konfiguration. Das ist alles kein Hexenwerk und für jeden zu schaffen.  
   
-* **26.04.2025** Spotify hat über Nacht von OAuth2 auf OAuth2 mit PKCE umgestellt. Alles überarbeitet. Uff.     
+* **04.06.2025** Sicherheitshinweise zum Token-Tool wurden hinzugefügt.   
 -- Mehr [Neuigkeiten](Neues-im-Wiki)  
  
 # Was zum...! Jetzt sägen die schon wieder!
