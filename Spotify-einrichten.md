@@ -28,7 +28,7 @@ Die App ist nun eingerichtet. Die nächste Seite *Basic Information* erscheint. 
 5. Der **Refresh-Token** wird nun angezeigt und kann in den **Sketch** eingetragen werden. 
 
 ### Unsicheres Gefühl?
-Wer Bedenken hat, ein ausführbares Programm von jemanden, der Monster baut, zu starten, hat damit natürlich grundsätzlich damit recht. Um die Bedenken auszuräumen, bitte die Datei [securtiy.txt](https://github.com/NikolaiRadke/Stopify/blob/main/token_tool/security.txt), um die Bedenken hoffentlich auszuräumen.  
+Wer Bedenken hat, ein ausführbares Programm von jemanden, der Monster baut, zu starten, hat damit natürlich grundsätzlich damit recht. Um die Bedenken auszuräumen, bitte die Datei [securtiy.txt](https://github.com/NikolaiRadke/Stopify/blob/main/token_tool/security.txt) lesen, um die Bedenken hoffentlich auszuräumen.  
   
 ## Und weiter
 Wie der **Client ID** und **Refresh-Token** in den Sketch kommen, wird [hier](Stopify-einrichten) erklärt.
