@@ -17,7 +17,7 @@ Kritik oder Mithilfe!
 ➡️ Ich hab nur macOS!
 
 Leider nein. Da ich keinen Mac besitze, kann ich das Tool nicht dafür entwickeln.
-Falls jemand helfen möchte: Sehr gern!
+Falls jemand helfen möchte: Sehr gern! Das Tool liegt im Phyton-Quelltext vor und kann auch unter macOS, sofern Python installiert ist, gestartet werden.
 
 ### „Mein ESP32 resettet ständig nach dem Upload!“
 ➡️ Hilfe?**
