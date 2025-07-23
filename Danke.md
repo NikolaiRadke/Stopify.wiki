@@ -2,8 +2,10 @@
   
 Ein großes **Danke** geht an:  
   
-- **Marcus Hansson** - für das ausgiebige Testen und die Inspiration zum Projekt 
-- **Elise Lindner** - für den nötigen Krach beim Testen.
+- **Marcus Hansson** - ausgiebiges Testen und die Inspiration zum Projekt.
+- **Daniel Schwabe**  Redaktionsarbeit.   
+- **Elise Lindner** - Krach beim Testen.  
+- **Make Magazin** - Veröffentlichung des Artikels.  
 
 ### Verwendete Ressourcen:  
 Dieses Projekt wurde mithilfe folgender Tools und Bibliotheken realisiert:
