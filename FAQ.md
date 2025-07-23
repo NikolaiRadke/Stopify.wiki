@@ -32,4 +32,4 @@ Ja.
 
 ### „Was ist mit anderen Diensten?"
 ➡️ Deezer?**
-Tatsächlich arbeite ich gerade an einer Variante, den *DeezerFreezer**.    
+Der Versuch, einen *DeezerFreezer** zu programmieren, scheiterte an Deezer, denn deren API erlaubt keine Player-Befehle wie "Pause".    
