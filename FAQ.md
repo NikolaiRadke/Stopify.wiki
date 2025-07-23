@@ -29,3 +29,7 @@ Wunder. Ein Reset allein hilft meist nicht.
 ➡️ Ernsthaft?**
 
 Ja.
+
+### „Was ist mit anderen Diensten?"
+➡️ Deezer?**
+Tatsächlich arbeite ich gerade an einer Variante, den *DeezerFreezer**.    
