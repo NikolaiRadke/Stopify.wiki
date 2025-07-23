@@ -31,5 +31,6 @@ Wunder. Ein Reset allein hilft meist nicht.
 Ja.
 
 ### „Was ist mit anderen Diensten?"
-➡️ Deezer?**
+➡️ Deezer?**  
+  
 Der Versuch, einen *DeezerFreezer** zu programmieren, scheiterte an Deezer, denn deren API erlaubt keine Player-Befehle wie "Pause".    
