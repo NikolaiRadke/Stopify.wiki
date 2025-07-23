@@ -12,6 +12,6 @@
 [Mitmachen!](Mitmachen)  
 [Danke](Danke)  
 [FAQ](FAQ)  
-[Make](Stopify in der Make)  
+(Stopify in der Make)[Make]  
   
 *Fotos: Nikolai Radke*  
