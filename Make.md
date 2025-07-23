@@ -1,4 +1,4 @@
-#Stopify im Make Magazin
+# Stopify im Make Magazin
  
 In Make Magazin wird Stopify umfangreich vorgestellt. Es wird näher auf Die Authentifizierung mit OAuth und PKCE eingegangen und FFT anhand von Beispielen erklärt. Mit dabei ist natürlich auch ein Aufruf, am Projekt mitzuarbeiten.  
 
