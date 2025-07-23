@@ -1,7 +1,7 @@
 # ![Stopify](http://www.nikolairadke.de/stopify/stopify_back_3.jpg)
 Das ist das Wiki zu **Stopify**, dem automatischen Abspielpausierer bei störendem Lärm.  Hier befinden sich alle Informationen zu Bau, Installation und Konfiguration. Das ist alles kein Hexenwerk und für jeden zu schaffen.  
   
-* **04.06.2025** Sicherheitshinweise zum Token-Tool wurden hinzugefügt.   
+* **23.07.2025** Ein umfangreicher Artikel über Stopify erscheint heie in Make 4/2025.
 -- Mehr [Neuigkeiten](Neues-im-Wiki)  
  
 # Was zum...! Jetzt sägen die schon wieder!
