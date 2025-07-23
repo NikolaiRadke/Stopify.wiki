@@ -49,4 +49,5 @@ Und hier gehts [los](Was-kann-Stopify).
 [Mitmachen!](Mitmachen)  
 [Danke](Danke)  
 [FAQ](FAQ)  
+[Stopify in der Make](Make)  
   
